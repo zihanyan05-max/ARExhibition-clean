@@ -57,3 +57,4 @@ crashlytics-build.properties
 .plastic/
 .vsconfig
 ignore.conf
+*_BurstDebugInformation_DoNotShip/
